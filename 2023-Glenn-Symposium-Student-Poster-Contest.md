@@ -50,3 +50,7 @@ https://github.com/LanaSina/better_poster_latex
 [How to create a better research poster in less time (#betterposter Generation 2).](https://youtu.be/SYk29tnxASs) by Dr. Mike Morrison - Templates https://osf.io/6ua4k/
 
 https://github.com/LanaSina/better_poster_latex
+
+### Case/CWRU logo
+
+* [Latest 2023](https://case.edu/brand/visual-identity/logos)
