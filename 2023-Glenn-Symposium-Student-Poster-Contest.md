@@ -12,11 +12,22 @@ How to cite:
 
 Enhancing Autonomous Satellite Communication Systems with Weather-Aware Scheduling and Reconfiguration `full reference needed`
 
+###  NOAA GRIB
+
+* [NCEP WMO GRIB2 Documentation](https://www.nco.ncep.noaa.gov/pmb/docs/grib2/grib2_doc/)
+
 ###  NOAA wgrib2
 
-###  NOAA on AWS Open Data
+###  NOAA on AWS Open Data and Google Public Datasets
+
+* [https://registry.opendata.aws/](https://registry.opendata.aws/)
+* [https://docs.aws.amazon.com/data-exchange/](https://docs.aws.amazon.com/data-exchange/)
+
+* [https://cloud.google.com/storage/docs/public-datasets/](https://cloud.google.com/storage/docs/public-datasets/)
 
 ###  AWS Free tier
+
+* [https://aws.amazon.com/free/](https://aws.amazon.com/free/?all-free-tier.sort-by=item.additionalFields.SortRank&all-free-tier.sort-order=asc&awsf.Free%20Tier%20Types=*all&awsf.Free%20Tier%20Categories=*all)
 
 ###  #betterposter
 
