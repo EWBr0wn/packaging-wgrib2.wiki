@@ -28,7 +28,9 @@ https://github.com/LanaSina/better_poster_latex
 
 * [NCEP WMO GRIB2 Documentation](https://www.nco.ncep.noaa.gov/pmb/docs/grib2/grib2_doc/)
 
-###  NOAA wgrib2
+###  NOAA wgrib2 utility
+
+* [wgrib2: wgrib for GRIB-2](https://www.cpc.ncep.noaa.gov/products/wesley/wgrib2/)
 
 ###  NOAA on AWS Open Data and Google Public Datasets
 
