@@ -1,4 +1,4 @@
-# Welcome to the post landing page - American Astronautical Society
+# Welcome to the poster landing page - American Astronautical Society
 
 _Title:_ **Supporting Weather-Aware Scheduling with NIMBUS**
 
@@ -8,9 +8,21 @@ As mission communication needs continue to expand, agile scheduling techniques w
 How to cite:
 `insert LaTeX here`
 
+## References
+
+A. Smith, E. Brown, A. Gannon, and F. Merat, "Enhancing Autonomous Satellite Communication Systems with Weather-Aware Scheduling and Reconfiguration." _2023 Cognitive Communications for Aerospace Applications Workshop (CCAA)_. IEEE, 2023.
+
+###  #betterposter
+
+[How to create a better research poster in less time (#betterposter Generation 1)](https://youtu.be/1RwJbhkCA58) by Dr. Mike Morrison - Templates https://osf.io/ef53g/
+
+[How to create a better research poster in less time (#betterposter Generation 2).](https://youtu.be/SYk29tnxASs) by Dr. Mike Morrison - Templates https://osf.io/6ua4k/
+
+https://github.com/LanaSina/better_poster_latex
+
 ## Links
 
-Enhancing Autonomous Satellite Communication Systems with Weather-Aware Scheduling and Reconfiguration `full reference needed`
+### [Code](../..) on GitHub.com
 
 ###  NOAA GRIB
 
