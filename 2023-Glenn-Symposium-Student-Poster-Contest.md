@@ -1,0 +1,27 @@
+# Welcome to the post landing page - American Astronautical Society
+
+_Title:_ **Supporting Weather-Aware Scheduling with NIMBUS**
+
+_Abstract:_
+As mission communication needs continue to expand, agile scheduling techniques will need to augment complete pre-launch mission communication planning.  Prediction of potential atmospheric preclusions provides opportunities to increase throughput or reschedule important data transmission.  As part of the Amazon Sustainability Data Initiative, the National Oceanic and Atmospheric Administration (NOAA) freely provides Multi-Radar/Multi-Sensor System (MRMS) files.  However, the MRMS dataset consists of 100+ products in separate files produced every two minutes each containing over 24 million points for the continental United States.  This frequency and volume forces a data architecture design such that completion of analysis occurs while still relevant.  Composition of compute cloud functions (Lambda) containing the NOAA National Centers for Environmental Prediction reference tool, wgrib2, and accompanying Python binding provides a platform for integrating Amazon Web Services (AWS) event notifications from NOAA MRMS and application code for selection and manipulation of relevant data subsets.  The resulting containerized system provided a foundation for scalable serverless implementation.  As the number of groundstations expands, the total processing time is not expected to grow significantly.  Benefits are not constrained to data throughput but also can improve power budget and other systems on the spacecraft.
+
+How to cite:
+`insert LaTeX here`
+
+## Links
+
+Enhancing Autonomous Satellite Communication Systems with Weather-Aware Scheduling and Reconfiguration `full reference needed`
+
+###  NOAA wgrib2
+
+###  NOAA on AWS Open Data
+
+###  AWS Free tier
+
+###  #betterposter
+
+[How to create a better research poster in less time (#betterposter Generation 1)](https://youtu.be/1RwJbhkCA58) by Dr. Mike Morrison - Templates https://osf.io/ef53g/
+
+[How to create a better research poster in less time (#betterposter Generation 2).](https://youtu.be/SYk29tnxASs) by Dr. Mike Morrison - Templates https://osf.io/6ua4k/
+
+https://github.com/LanaSina/better_poster_latex
